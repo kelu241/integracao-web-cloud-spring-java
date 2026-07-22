@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: client-limit
+
+  config:
+    import: "optional:configserver:http://localhost:8888"
+
+server:
+  port: 8080
+
+client-limit:
+  inferior: 1
+  superior: 12
